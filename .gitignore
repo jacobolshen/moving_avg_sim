@@ -1,0 +1,23 @@
+#Simulation and Python
+__pycache__/
+sim_build/
+*.vcd
+results.xml
+
+#Quartus build artifacts
+db/
+incremental_db/
+output_files/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sof
+*.pin
+
+# macOS & Python venv
+.DS_Store
+.venv/
